@@ -1,0 +1,36 @@
+# Core data stack
+numpy
+pandas
+scipy
+
+# Visualization / EDA
+matplotlib
+seaborn
+plotly
+ydata-profiling
+
+# Machine learning (classical, no deep learning)
+scikit-learn
+xgboost
+lightgbm
+imbalanced-learn
+statsmodels
+shap
+
+# Model saving
+joblib
+
+# Notebooks
+jupyterlab
+ipykernel
+
+# API
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+python-dotenv
+
+# Testing
+pytest
+httpx
